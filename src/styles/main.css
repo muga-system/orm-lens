@@ -95,3 +95,18 @@ h1 {
   font-size: 0.875rem;
   line-height: 1.6;
 }
+
+@media (max-width: 760px) {
+  .app-shell {
+    width: min(100% - 24px, 1120px);
+    padding: 40px 0;
+  }
+
+  .workflow {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: clamp(2.5rem, 16vw, 4rem);
+  }
+}
