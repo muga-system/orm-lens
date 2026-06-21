@@ -53,5 +53,3 @@ rawInputElement.textContent = formatJson(rawUserInput);
 domainEntityElement.textContent = formatJson(domainEntity);
 persistenceModelElement.textContent = formatJson(persistenceModel);
 publicOutputElement.textContent = formatJson(publicOutput);
-
-console.info("ORM Lens: JavaScript conectado");
