@@ -18,3 +18,7 @@ El formato se mantiene simple para conservar trazabilidad sin agregar documentac
 - Conexión del CSS base inicial.
 - Definición del dato crudo inicial en JavaScript.
 - Renderizado de la entrada cruda en la interfaz.
+- Normalización del dato crudo como entidad de dominio.
+- Adaptación de la entidad a representación persistente.
+- Creación de una salida controlada desde el modelo persistente.
+- Renderizado completo del flujo principal de ORM Lens.
