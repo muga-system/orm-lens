@@ -13,3 +13,8 @@ El formato se mantiene simple para conservar trazabilidad sin agregar documentac
 - Creación del archivo `.gitignore`.
 - Creación del `README.md` inicial.
 - Documentación del concepto técnico de ORM Lens.
+- Creación del HTML base visible.
+- Definición de la estructura semántica del flujo.
+- Conexión del CSS base inicial.
+- Definición del dato crudo inicial en JavaScript.
+- Renderizado de la entrada cruda en la interfaz.
