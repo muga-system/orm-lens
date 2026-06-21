@@ -12,6 +12,16 @@ function formatJson(data) {
   return JSON.stringify(data, null, 2);
 }
 
+function getRequiredElement(selector) {
+  const element = document.querySelector(selector);
+
+  if (!element) {
+    throw new Error(`No se encontró el elemento requerido: ${selector}`);
+  }
+
+  return element;
+}
+
 function normalizeUserInput(input) {
   return {
     name: input.name.trim(),
@@ -44,10 +54,10 @@ const publicOutput = Object.freeze(
   mapPersistenceModelToPublicOutput(persistenceModel),
 );
 
-const rawInputElement = document.querySelector("#raw-input");
-const domainEntityElement = document.querySelector("#domain-entity");
-const persistenceModelElement = document.querySelector("#persistence-model");
-const publicOutputElement = document.querySelector("#public-output");
+const rawInputElement = getRequiredElement("#raw-input");
+const domainEntityElement = getRequiredElement("#domain-entity");
+const persistenceModelElement = getRequiredElement("#persistence-model");
+const publicOutputElement = getRequiredElement("#public-output");
 
 rawInputElement.textContent = formatJson(rawUserInput);
 domainEntityElement.textContent = formatJson(domainEntity);
