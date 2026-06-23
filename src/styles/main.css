@@ -67,13 +67,27 @@ h1 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
+  counter-reset: workflow-step;
 }
 
 .panel {
+  position: relative;
   min-height: 240px;
   padding: 24px;
   background: var(--surface-color);
   border: 1px solid var(--border-soft);
+  position: relative;
+  counter-increment: workflow-step;
+}
+
+.panel::before {
+  content: counter(workflow-step, decimal-leading-zero);
+  display: block;
+  margin-bottom: 24px;
+  color: var(--surface-muted);
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
 }
 
 .panel h2 {
