@@ -8,14 +8,23 @@ ORM Lens es una herramienta mínima para visualizar cómo un dato externo atravi
 
 Un ORM organiza la traducción entre datos externos, entidades de dominio y estructuras de persistencia.
 
-Este proyecto reduce ese concepto a una pieza visual simple.
+Este proyecto reduce ese concepto a una pieza visual simple, donde cada capa del flujo queda separada y visible.
 
-El flujo principal es:
+## Flujo principal
 
-1. entrada cruda;
-2. entidad normalizada;
-3. representación persistente;
-4. salida controlada.
+La herramienta muestra cuatro etapas:
+
+1. **Entrada cruda**
+   Dato externo antes de aplicar reglas internas del sistema.
+
+2. **Entidad normalizada**
+   Forma interna del dato después de limpiar valores y tipos.
+
+3. **Representación persistente**
+   Adaptación del dato a una estructura similar a almacenamiento.
+
+4. **Salida controlada**
+   Datos que el sistema decide exponer hacia afuera.
 
 ## Objetivo
 
@@ -25,40 +34,73 @@ La prioridad no es implementar un ORM completo.
 
 La prioridad es hacer visible la separación entre:
 
-- dato externo;
-- entidad de dominio;
-- modelo de persistencia;
-- salida pública.
+* dato externo;
+* entidad de dominio;
+* modelo de persistencia;
+* salida pública.
 
-## Alcance inicial
+## Alcance de v0.1.0
 
-La versión `v0.1.0` debe permitir:
+La versión inicial permite:
 
-- mostrar un dato crudo de ejemplo;
-- transformarlo en una entidad normalizada;
-- adaptarlo a una representación persistente;
-- devolver una salida controlada;
-- visualizar cada paso como una capa separada.
+* mostrar un dato crudo de ejemplo;
+* normalizarlo como entidad de dominio;
+* adaptarlo a una representación persistente simulada;
+* generar una salida controlada;
+* visualizar cada capa en un panel separado;
+* leer el flujo completo sin backend ni base de datos real.
 
 ## Fuera de alcance
 
 Esta versión no incluye:
 
-- backend;
-- base de datos real;
-- autenticación;
-- ORM real;
-- múltiples entidades;
-- dashboard genérico;
-- edición avanzada de registros.
+* backend;
+* base de datos real;
+* autenticación;
+* ORM real;
+* múltiples entidades;
+* formularios editables;
+* persistencia en navegador;
+* dashboard genérico.
 
 ## Stack
 
-- HTML
-- CSS
-- JavaScript vanilla
-- GitHub Pages
+* HTML
+* CSS
+* JavaScript vanilla
+
+## Decisiones técnicas
+
+* El proyecto usa JavaScript vanilla para mantener el flujo legible.
+* La persistencia se simula porque el foco está en la traducción entre capas.
+* Los datos se renderizan como JSON para mostrar la transformación con claridad.
+* La interfaz usa paneles separados para reforzar la responsabilidad de cada etapa.
+* El diseño mantiene superficies rectas y `border-radius: 0`.
+
+## Estructura del proyecto
+
+```text
+muga-orm-lens/
+├── CHANGELOG.md
+├── README.md
+├── docs/
+│   └── concept.md
+├── index.html
+└── src/
+    ├── scripts/
+    │   └── main.js
+    └── styles/
+        └── main.css
+```
 
 ## Estado
 
-En desarrollo.
+Versión inicial funcional.
+
+Pendiente antes de publicación final:
+
+* configurar repositorio remoto;
+* publicar demo;
+* agregar enlace de demo;
+* cerrar `v0.1.0`;
+* preparar publicación de LinkedIn.
