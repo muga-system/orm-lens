@@ -22,3 +22,12 @@ El formato se mantiene simple para conservar trazabilidad sin agregar documentac
 - Adaptación de la entidad a representación persistente.
 - Creación de una salida controlada desde el modelo persistente.
 - Renderizado completo del flujo principal de ORM Lens.
+
+
+### Changed
+
+- Agrupación de las capas del flujo en una estructura común.
+- Separación del renderizado en una función dedicada.
+- Validación de referencias obligatorias del DOM.
+- Declaración explícita de metadatos simulados de persistencia.
+- Limpieza del mensaje inicial de consola.
