@@ -8,6 +8,11 @@ const rawUserInput = Object.freeze({
   age: "32",
 });
 
+const simulatedPersistenceMetadata = Object.freeze({
+  id: "user_001",
+  createdAt: "2026-06-19",
+});
+
 function formatJson(data) {
   return JSON.stringify(data, null, 2);
 }
@@ -32,11 +37,11 @@ function normalizeUserInput(input) {
 
 function mapUserToPersistenceModel(user) {
   return {
-    id: "user_001",
+    id: simulatedPersistenceMetadata.id,
     full_name: user.name,
     email_address: user.email,
     age: user.age,
-    created_at: "2026-06-19",
+    created_at: simulatedPersistenceMetadata.createdAt,
   };
 }
 
