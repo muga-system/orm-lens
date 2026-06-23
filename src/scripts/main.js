@@ -59,7 +59,11 @@ const domainEntityElement = getRequiredElement("#domain-entity");
 const persistenceModelElement = getRequiredElement("#persistence-model");
 const publicOutputElement = getRequiredElement("#public-output");
 
-rawInputElement.textContent = formatJson(rawUserInput);
-domainEntityElement.textContent = formatJson(domainEntity);
-persistenceModelElement.textContent = formatJson(persistenceModel);
-publicOutputElement.textContent = formatJson(publicOutput);
+function renderWorkflow() {
+  rawInputElement.textContent = formatJson(rawUserInput);
+  domainEntityElement.textContent = formatJson(domainEntity);
+  persistenceModelElement.textContent = formatJson(persistenceModel);
+  publicOutputElement.textContent = formatJson(publicOutput);
+}
+
+renderWorkflow();
