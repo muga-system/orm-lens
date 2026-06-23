@@ -54,16 +54,23 @@ const publicOutput = Object.freeze(
   mapPersistenceModelToPublicOutput(persistenceModel),
 );
 
+const workflow = Object.freeze({
+  rawInput: rawUserInput,
+  domainEntity,
+  persistenceModel,
+  publicOutput,
+});
+
 const rawInputElement = getRequiredElement("#raw-input");
 const domainEntityElement = getRequiredElement("#domain-entity");
 const persistenceModelElement = getRequiredElement("#persistence-model");
 const publicOutputElement = getRequiredElement("#public-output");
 
 function renderWorkflow() {
-  rawInputElement.textContent = formatJson(rawUserInput);
-  domainEntityElement.textContent = formatJson(domainEntity);
-  persistenceModelElement.textContent = formatJson(persistenceModel);
-  publicOutputElement.textContent = formatJson(publicOutput);
+  rawInputElement.textContent = formatJson(workflow.rawInput);
+  domainEntityElement.textContent = formatJson(workflow.domainEntity);
+  persistenceModelElement.textContent = formatJson(workflow.persistenceModel);
+  publicOutputElement.textContent = formatJson(workflow.publicOutput);
 }
 
 renderWorkflow();
